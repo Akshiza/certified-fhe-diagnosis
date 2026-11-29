@@ -1,0 +1,209 @@
+{
+  "task": "oct_abnormal",
+  "test_patients": 1000,
+  "batch_size": 1024,
+  "environment": {
+    "cpu": "Intel(R) Core(TM) Ultra 7 255H",
+    "logical_cpus": 16,
+    "omp_num_threads": "1",
+    "python": "3.12.3"
+  },
+  "models": {
+    "M1-16": {
+      "test_auc": 0.8775893333333333,
+      "ladder": [
+        {
+          "moduli": 2,
+          "x_bits": 15,
+          "w_bits": 15,
+          "plaintext_bits": 95,
+          "sound_every_patient": true,
+          "patients": 1000,
+          "certified": 994,
+          "certified_fraction": 0.994,
+          "flips_total": 0,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0,
+          "keygen_s": 0.23523199099872727,
+          "encrypt_s": 29.75987628599978,
+          "model_encode_s": 33.30704813601187,
+          "evaluate_s": 22.727941688710416,
+          "decrypt_s": 0.018752242998743895,
+          "ring_dim": 16384,
+          "input_ciphertext_bytes": 1234187696,
+          "output_ciphertexts": 3,
+          "ring_dim_t50": 16384
+        },
+        {
+          "moduli": 3,
+          "x_bits": 16,
+          "w_bits": 26,
+          "plaintext_bits": 123,
+          "sound_every_patient": true,
+          "patients": 1000,
+          "certified": 999,
+          "certified_fraction": 0.999,
+          "flips_total": 0,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0,
+          "keygen_s": 0.2942089499993017,
+          "encrypt_s": 43.127202661999036,
+          "model_encode_s": 61.09454876396194,
+          "evaluate_s": 40.76236656798574,
+          "decrypt_s": 0.02384175699262414,
+          "ring_dim": 16384,
+          "input_ciphertext_bytes": 1234187696,
+          "output_ciphertexts": 3,
+          "ring_dim_t50": 16384
+        }
+      ],
+      "escalation": {
+        "patients": 1000,
+        "diagnosed": 999,
+        "referred": 1,
+        "wrong_diagnoses": 0,
+        "patients_per_level": [
+          994,
+          5
+        ],
+        "mean_cost": 2.018,
+        "cost_if_always_top": 3.0
+      },
+      "cost": {
+        "cheap_level_eval_s": 22.727941688710416,
+        "top_level_eval_s": 40.76236656798574,
+        "escalated_fraction": 0.006000000000000005,
+        "per_patient_at_volume_ms": 22.434097546990557,
+        "reach_fraction_per_level": [
+          1.0,
+          0.006000000000000005
+        ],
+        "per_patient_incl_model_encoding_ms": 55.31848761397849,
+        "input_gb_per_batch_at_volume": 2.4905907705279997
+      },
+      "ckks": {
+        "max_abs_error": 3.8819489844854616e-09,
+        "decision_agreement": 1.0,
+        "auc": 0.8775893333333334,
+        "keygen_s": 0.06925801299803425,
+        "encrypt_s": 7.409407006001857,
+        "model_encode_s": 0.0,
+        "evaluate_s": 33.48749782900995,
+        "decrypt_s": 0.0076772580068791285,
+        "ring_dim": 16384,
+        "input_ciphertext_bytes": 1028566448,
+        "per_patient_ms": 32.70263459864253
+      }
+    },
+    "M2-16": {
+      "test_auc": 0.8919626666666667,
+      "ladder": [
+        {
+          "moduli": 4,
+          "x_bits": 13,
+          "w_bits": 15,
+          "plaintext_bits": 190,
+          "sound_every_patient": true,
+          "patients": 1000,
+          "certified": 956,
+          "certified_fraction": 0.956,
+          "flips_total": 0,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0,
+          "keygen_s": 0.5775934100020095,
+          "encrypt_s": 66.27113860499958,
+          "model_encode_s": 98.43515371576359,
+          "evaluate_s": 84.88028854619188,
+          "decrypt_s": 0.12660741999570746,
+          "ring_dim": 16384,
+          "input_ciphertext_bytes": 1439804240,
+          "output_ciphertexts": 9,
+          "ring_dim_t50": 16384
+        },
+        {
+          "moduli": 5,
+          "x_bits": 16,
+          "w_bits": 22,
+          "plaintext_bits": 240,
+          "sound_every_patient": true,
+          "patients": 1000,
+          "certified": 996,
+          "certified_fraction": 0.996,
+          "flips_total": 0,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0,
+          "keygen_s": 0.7277338970088749,
+          "encrypt_s": 82.54208071500761,
+          "model_encode_s": 123.06575702536065,
+          "evaluate_s": 105.8947802706025,
+          "decrypt_s": 0.15870645699760644,
+          "ring_dim": 16384,
+          "input_ciphertext_bytes": 1439804240,
+          "output_ciphertexts": 9,
+          "ring_dim_t50": 16384
+        },
+        {
+          "moduli": 6,
+          "x_bits": 16,
+          "w_bits": 26,
+          "plaintext_bits": 268,
+          "sound_every_patient": true,
+          "patients": 1000,
+          "certified": 996,
+          "certified_fraction": 0.996,
+          "flips_total": 0,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0,
+          "keygen_s": 0.868025862997456,
+          "encrypt_s": 99.17533872900822,
+          "model_encode_s": 147.70384973138425,
+          "evaluate_s": 127.23250571633253,
+          "decrypt_s": 0.19102196900348645,
+          "ring_dim": 16384,
+          "input_ciphertext_bytes": 1439804240,
+          "output_ciphertexts": 9,
+          "ring_dim_t50": 16384
+        }
+      ],
+      "escalation": {
+        "patients": 1000,
+        "diagnosed": 996,
+        "referred": 4,
+        "wrong_diagnoses": 0,
+        "patients_per_level": [
+          956,
+          40,
+          0
+        ],
+        "mean_cost": 4.244,
+        "cost_if_always_top": 6.0
+      },
+      "cost": {
+        "cheap_level_eval_s": 84.88028854619188,
+        "top_level_eval_s": 127.23250571633253,
+        "escalated_fraction": 0.04400000000000004,
+        "per_patient_at_volume_ms": 87.93807509859738,
+        "reach_fraction_per_level": [
+          1.0,
+          0.04400000000000004,
+          0.0040000000000000036
+        ],
+        "per_patient_incl_model_encoding_ms": 189.93110480934448,
+        "input_gb_per_batch_at_volume": 6.110529194560001
+      },
+      "ckks": {
+        "max_abs_error": 5.55612800212657e-09,
+        "decision_agreement": 1.0,
+        "auc": 0.8919626666666667,
+        "keygen_s": 0.19713050599966664,
+        "encrypt_s": 20.355202365994046,
+        "model_encode_s": 0.0,
+        "evaluate_s": 104.64589328598231,
+        "decrypt_s": 0.015130489999137353,
+        "ring_dim": 32768,
+        "input_ciphertext_bytes": 2878439536,
+        "per_patient_ms": 102.1932551620921
+      }
+    }
+  }
+}

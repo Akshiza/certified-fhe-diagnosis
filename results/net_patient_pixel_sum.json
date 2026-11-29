@@ -1,0 +1,142 @@
+{
+  "modulus_bits_assumption": 50,
+  "bound_extra_bits": 4,
+  "models": {
+    "M1": {
+      "levels": [
+        {
+          "moduli": 1,
+          "x_bits": 6,
+          "w_bits": 8,
+          "plaintext_bits": 49,
+          "global_bound": 46.8114435964,
+          "patient_bound_median": 6.744883787614189,
+          "sound_every_patient": true,
+          "max_error_over_bound": 0.042843609648079456,
+          "patients": 624,
+          "certified": 152,
+          "certified_fraction": 0.24358974358974358,
+          "flips_total": 4,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 4
+        },
+        {
+          "moduli": 2,
+          "x_bits": 15,
+          "w_bits": 19,
+          "plaintext_bits": 96,
+          "global_bound": 0.03900849296963298,
+          "patient_bound_median": 0.006560121327474252,
+          "sound_every_patient": true,
+          "max_error_over_bound": 0.09359453186866024,
+          "patients": 624,
+          "certified": 624,
+          "certified_fraction": 1.0,
+          "flips_total": 0,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0
+        }
+      ],
+      "ladder_chosen_on_validation": [
+        2
+      ],
+      "apr": {
+        "patients": 624,
+        "diagnosed": 624,
+        "referred": 0,
+        "wrong_diagnoses": 0,
+        "patients_per_level": [
+          624
+        ],
+        "mean_cost": 2.0,
+        "cost_if_always_top": 2.0
+      }
+    },
+    "M2": {
+      "levels": [
+        {
+          "moduli": 2,
+          "x_bits": 2,
+          "w_bits": 2,
+          "plaintext_bits": 66,
+          "global_bound": 210539367.6626724,
+          "patient_bound_median": 3899468.984995281,
+          "sound_every_patient": true,
+          "max_error_over_bound": 3.289406836797341e-05,
+          "patients": 624,
+          "certified": 0,
+          "certified_fraction": 0.0,
+          "flips_total": 80,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 80
+        },
+        {
+          "moduli": 3,
+          "x_bits": 9,
+          "w_bits": 13,
+          "plaintext_bits": 146,
+          "global_bound": 1260.0861803508024,
+          "patient_bound_median": 1.6749921314766567,
+          "sound_every_patient": true,
+          "max_error_over_bound": 0.02598438072138673,
+          "patients": 624,
+          "certified": 535,
+          "certified_fraction": 0.8573717948717948,
+          "flips_total": 1,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 1
+        },
+        {
+          "moduli": 4,
+          "x_bits": 14,
+          "w_bits": 18,
+          "plaintext_bits": 198,
+          "global_bound": 39.06764318409143,
+          "patient_bound_median": 0.04957051737171518,
+          "sound_every_patient": true,
+          "max_error_over_bound": 0.023976014423730835,
+          "patients": 624,
+          "certified": 621,
+          "certified_fraction": 0.9951923076923077,
+          "flips_total": 0,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0
+        },
+        {
+          "moduli": 5,
+          "x_bits": 14,
+          "w_bits": 24,
+          "plaintext_bits": 240,
+          "global_bound": 20.14094930127311,
+          "patient_bound_median": 0.03239088469837785,
+          "sound_every_patient": true,
+          "max_error_over_bound": 0.03581736579121559,
+          "patients": 624,
+          "certified": 622,
+          "certified_fraction": 0.9967948717948718,
+          "flips_total": 0,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0
+        }
+      ],
+      "ladder_chosen_on_validation": [
+        3,
+        4,
+        5
+      ],
+      "apr": {
+        "patients": 624,
+        "diagnosed": 622,
+        "referred": 2,
+        "wrong_diagnoses": 0,
+        "patients_per_level": [
+          535,
+          86,
+          1
+        ],
+        "mean_cost": 3.594551282051282,
+        "cost_if_always_top": 5.0
+      }
+    }
+  }
+}

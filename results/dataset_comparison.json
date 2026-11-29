@@ -1,0 +1,549 @@
+[
+  {
+    "dataset": "pneumoniamnist",
+    "size": 14,
+    "test_patients": 624,
+    "lr": {
+      "accuracy": 0.8766025641025641,
+      "auc": 0.9277777777777778
+    },
+    "networks": {
+      "M1-16": {
+        "accuracy": 0.8862179487179487,
+        "auc": 0.9343085689239535,
+        "auc_gain_ci95": [
+          0.0016869384177076953,
+          0.011648586456278783
+        ],
+        "val_auc": 0.9913738931733791,
+        "escalation": {
+          "fits": true,
+          "levels": [
+            {
+              "moduli": 1,
+              "x_bits": 6,
+              "w_bits": 8,
+              "certified_fraction": 0.24358974358974358,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 2,
+              "x_bits": 15,
+              "w_bits": 19,
+              "certified_fraction": 1.0,
+              "sound_every_patient": true
+            }
+          ],
+          "ladder": [
+            2
+          ],
+          "escalation_cost": 2.0,
+          "escalation_referred": 0,
+          "wrong": 0,
+          "top_moduli": 2,
+          "top_referred": 0
+        }
+      },
+      "M1-64": {
+        "accuracy": 0.8798076923076923,
+        "auc": 0.930166557089634,
+        "auc_gain_ci95": [
+          -0.0013705347359192432,
+          0.006377931185623711
+        ],
+        "val_auc": 0.9912215557459774,
+        "escalation": {
+          "fits": true,
+          "levels": [
+            {
+              "moduli": 1,
+              "x_bits": 5,
+              "w_bits": 9,
+              "certified_fraction": 0.10256410256410256,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 2,
+              "x_bits": 13,
+              "w_bits": 21,
+              "certified_fraction": 1.0,
+              "sound_every_patient": true
+            }
+          ],
+          "ladder": [
+            2
+          ],
+          "escalation_cost": 2.0,
+          "escalation_referred": 0,
+          "wrong": 0,
+          "top_moduli": 2,
+          "top_referred": 0
+        }
+      },
+      "M2": {
+        "accuracy": 0.8894230769230769,
+        "auc": 0.9381328073635766,
+        "auc_gain_ci95": [
+          0.0034492110453648557,
+          0.01854125575279413
+        ],
+        "val_auc": 0.9917547367418833,
+        "escalation": {
+          "fits": true,
+          "levels": [
+            {
+              "moduli": 2,
+              "x_bits": 2,
+              "w_bits": 2,
+              "certified_fraction": 0.0,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 3,
+              "x_bits": 9,
+              "w_bits": 13,
+              "certified_fraction": 0.8573717948717948,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 4,
+              "x_bits": 14,
+              "w_bits": 18,
+              "certified_fraction": 0.9951923076923077,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 5,
+              "x_bits": 14,
+              "w_bits": 24,
+              "certified_fraction": 0.9967948717948718,
+              "sound_every_patient": true
+            }
+          ],
+          "ladder": [
+            3,
+            4,
+            5
+          ],
+          "escalation_cost": 3.594551282051282,
+          "escalation_referred": 2,
+          "wrong": 0,
+          "top_moduli": 5,
+          "top_referred": 2
+        }
+      }
+    }
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "size": 28,
+    "test_patients": 624,
+    "lr": {
+      "accuracy": 0.8717948717948718,
+      "auc": 0.9266600920447075
+    },
+    "networks": {
+      "M1-16": {
+        "accuracy": 0.8782051282051282,
+        "auc": 0.9288954635108482,
+        "auc_gain_ci95": [
+          -0.0027303857111549146,
+          0.007286872671487868
+        ],
+        "val_auc": 0.9933733219080263,
+        "escalation": {
+          "fits": true,
+          "levels": [
+            {
+              "moduli": 1,
+              "x_bits": 2,
+              "w_bits": 2,
+              "certified_fraction": 0.0,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 2,
+              "x_bits": 15,
+              "w_bits": 19,
+              "certified_fraction": 0.9983974358974359,
+              "sound_every_patient": true
+            }
+          ],
+          "ladder": [
+            2
+          ],
+          "escalation_cost": 2.0,
+          "escalation_referred": 1,
+          "wrong": 0,
+          "top_moduli": 2,
+          "top_referred": 1
+        }
+      },
+      "M1-64": {
+        "accuracy": 0.8830128205128205,
+        "auc": 0.931941705018628,
+        "auc_gain_ci95": [
+          4.191321499014144e-05,
+          0.011220688143764984
+        ],
+        "val_auc": 0.9920784537751118,
+        "escalation": {
+          "fits": true,
+          "levels": [
+            {
+              "moduli": 1,
+              "x_bits": 2,
+              "w_bits": 2,
+              "certified_fraction": 0.0,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 2,
+              "x_bits": 14,
+              "w_bits": 20,
+              "certified_fraction": 0.9983974358974359,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 3,
+              "x_bits": 15,
+              "w_bits": 21,
+              "certified_fraction": 0.9983974358974359,
+              "sound_every_patient": true
+            }
+          ],
+          "ladder": [
+            2,
+            3
+          ],
+          "escalation_cost": 2.0048076923076925,
+          "escalation_referred": 1,
+          "wrong": 0,
+          "top_moduli": 3,
+          "top_referred": 1
+        }
+      },
+      "M2": {
+        "accuracy": 0.8862179487179487,
+        "auc": 0.9262436993206223,
+        "auc_gain_ci95": [
+          -0.006454361165899608,
+          0.007254547446855086
+        ],
+        "val_auc": 0.9916214414929068,
+        "escalation": {
+          "fits": true,
+          "levels": [
+            {
+              "moduli": 2,
+              "x_bits": 2,
+              "w_bits": 2,
+              "certified_fraction": 0.0,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 3,
+              "x_bits": 9,
+              "w_bits": 13,
+              "certified_fraction": 0.6907051282051282,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 4,
+              "x_bits": 15,
+              "w_bits": 17,
+              "certified_fraction": 0.9839743589743589,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 5,
+              "x_bits": 16,
+              "w_bits": 22,
+              "certified_fraction": 0.9983974358974359,
+              "sound_every_patient": true
+            }
+          ],
+          "ladder": [
+            3,
+            4,
+            5
+          ],
+          "escalation_cost": 4.3173076923076925,
+          "escalation_referred": 1,
+          "wrong": 0,
+          "top_moduli": 5,
+          "top_referred": 1
+        }
+      }
+    }
+  },
+  {
+    "dataset": "breastmnist",
+    "size": 14,
+    "test_patients": 156,
+    "lr": {
+      "accuracy": 0.7692307692307693,
+      "auc": 0.8149540517961571
+    },
+    "networks": {
+      "M1-16": {
+        "accuracy": 0.7243589743589743,
+        "auc": 0.8185045948203843,
+        "auc_gain_ci95": [
+          -0.043880534670008374,
+          0.053477443609022755
+        ],
+        "val_auc": 0.8604845446950711,
+        "escalation": {
+          "fits": true,
+          "levels": [
+            {
+              "moduli": 1,
+              "x_bits": 6,
+              "w_bits": 8,
+              "certified_fraction": 0.1346153846153846,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 2,
+              "x_bits": 11,
+              "w_bits": 17,
+              "certified_fraction": 0.9807692307692307,
+              "sound_every_patient": true
+            }
+          ],
+          "ladder": [
+            2
+          ],
+          "escalation_cost": 2.0,
+          "escalation_referred": 3,
+          "wrong": 0,
+          "top_moduli": 2,
+          "top_referred": 3
+        }
+      },
+      "M1-64": {
+        "accuracy": 0.782051282051282,
+        "auc": 0.8088972431077694,
+        "auc_gain_ci95": [
+          -0.054365079365079415,
+          0.040940893901420264
+        ],
+        "val_auc": 0.8638262322472849,
+        "escalation": {
+          "fits": true,
+          "levels": [
+            {
+              "moduli": 1,
+              "x_bits": 2,
+              "w_bits": 2,
+              "certified_fraction": 0.0,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 2,
+              "x_bits": 15,
+              "w_bits": 19,
+              "certified_fraction": 1.0,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 3,
+              "x_bits": 15,
+              "w_bits": 21,
+              "certified_fraction": 1.0,
+              "sound_every_patient": true
+            }
+          ],
+          "ladder": [
+            2,
+            3
+          ],
+          "escalation_cost": 2.0,
+          "escalation_referred": 0,
+          "wrong": 0,
+          "top_moduli": 3,
+          "top_referred": 0
+        }
+      },
+      "M2": {
+        "accuracy": 0.7884615384615384,
+        "auc": 0.7817460317460316,
+        "auc_gain_ci95": [
+          -0.0950292397660818,
+          0.02677527151211347
+        ],
+        "val_auc": 0.8613199665831245,
+        "escalation": {
+          "fits": true,
+          "levels": [
+            {
+              "moduli": 2,
+              "x_bits": 2,
+              "w_bits": 2,
+              "certified_fraction": 0.0,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 3,
+              "x_bits": 12,
+              "w_bits": 12,
+              "certified_fraction": 0.8717948717948718,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 4,
+              "x_bits": 13,
+              "w_bits": 17,
+              "certified_fraction": 0.9871794871794872,
+              "sound_every_patient": true
+            }
+          ],
+          "ladder": [
+            3,
+            4
+          ],
+          "escalation_cost": 3.5128205128205128,
+          "escalation_referred": 2,
+          "wrong": 0,
+          "top_moduli": 4,
+          "top_referred": 2
+        }
+      }
+    }
+  },
+  {
+    "dataset": "breastmnist",
+    "size": 28,
+    "test_patients": 156,
+    "lr": {
+      "accuracy": 0.7628205128205128,
+      "auc": 0.8187134502923976
+    },
+    "networks": {
+      "M1-16": {
+        "accuracy": 0.7884615384615384,
+        "auc": 0.8310359231411862,
+        "auc_gain_ci95": [
+          -0.04385964912280693,
+          0.07186194653299914
+        ],
+        "val_auc": 0.8437761069340017,
+        "escalation": {
+          "fits": true,
+          "levels": [
+            {
+              "moduli": 1,
+              "x_bits": 2,
+              "w_bits": 2,
+              "certified_fraction": 0.0,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 2,
+              "x_bits": 14,
+              "w_bits": 18,
+              "certified_fraction": 0.9935897435897436,
+              "sound_every_patient": true
+            }
+          ],
+          "ladder": [
+            2
+          ],
+          "escalation_cost": 2.0,
+          "escalation_referred": 1,
+          "wrong": 0,
+          "top_moduli": 2,
+          "top_referred": 1
+        }
+      },
+      "M1-64": {
+        "accuracy": 0.8141025641025641,
+        "auc": 0.8061821219715958,
+        "auc_gain_ci95": [
+          -0.07543337510442791,
+          0.05661027568922309
+        ],
+        "val_auc": 0.8429406850459482,
+        "escalation": {
+          "fits": true,
+          "levels": [
+            {
+              "moduli": 1,
+              "x_bits": 2,
+              "w_bits": 2,
+              "certified_fraction": 0.0,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 2,
+              "x_bits": 11,
+              "w_bits": 17,
+              "certified_fraction": 0.9871794871794872,
+              "sound_every_patient": true
+            }
+          ],
+          "ladder": [
+            2
+          ],
+          "escalation_cost": 2.0,
+          "escalation_referred": 2,
+          "wrong": 0,
+          "top_moduli": 2,
+          "top_referred": 2
+        }
+      },
+      "M2": {
+        "accuracy": 0.6217948717948718,
+        "auc": 0.7944862155388471,
+        "auc_gain_ci95": [
+          -0.09755116959064336,
+          0.04826649958228918
+        ],
+        "val_auc": 0.844611528822055,
+        "escalation": {
+          "fits": true,
+          "levels": [
+            {
+              "moduli": 2,
+              "x_bits": 2,
+              "w_bits": 2,
+              "certified_fraction": 0.0,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 3,
+              "x_bits": 9,
+              "w_bits": 13,
+              "certified_fraction": 0.3525641025641026,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 4,
+              "x_bits": 15,
+              "w_bits": 17,
+              "certified_fraction": 0.967948717948718,
+              "sound_every_patient": true
+            },
+            {
+              "moduli": 5,
+              "x_bits": 16,
+              "w_bits": 20,
+              "certified_fraction": 0.9935897435897436,
+              "sound_every_patient": true
+            }
+          ],
+          "ladder": [
+            4,
+            5
+          ],
+          "escalation_cost": 4.160256410256411,
+          "escalation_referred": 1,
+          "wrong": 0,
+          "top_moduli": 5,
+          "top_referred": 1
+        }
+      }
+    }
+  }
+]

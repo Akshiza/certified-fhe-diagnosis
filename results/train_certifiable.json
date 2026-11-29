@@ -1,0 +1,28 @@
+{
+  "M1": {
+    "improved": true,
+    "val_certified": 0.9484732824427481,
+    "best_epoch": 39,
+    "val_auc": 0.9871274873845568,
+    "base_val_auc": 0.9913738931733791,
+    "lambda": 1.0,
+    "kappa": 1.5,
+    "target_bits": [
+      10,
+      10
+    ]
+  },
+  "M2": {
+    "improved": true,
+    "val_certified": 0.0,
+    "best_epoch": 0,
+    "val_auc": 0.9872036560982576,
+    "base_val_auc": 0.9917547367418833,
+    "lambda": 0.1,
+    "kappa": 1.5,
+    "target_bits": [
+      6,
+      10
+    ]
+  }
+}

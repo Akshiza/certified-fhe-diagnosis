@@ -1,0 +1,133 @@
+{
+  "task": "oct_abnormal",
+  "size": 28,
+  "lr_test_auc": 0.6952640000000001,
+  "networks": {
+    "M1-16": {
+      "test_auc": 0.8775893333333333,
+      "levels": [
+        {
+          "moduli": 1,
+          "x_bits": 2,
+          "w_bits": 2,
+          "plaintext_bits": 38,
+          "certified_fraction": 0.0,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 299,
+          "sound_every_patient": true
+        },
+        {
+          "moduli": 2,
+          "x_bits": 16,
+          "w_bits": 18,
+          "plaintext_bits": 100,
+          "certified_fraction": 0.999,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0,
+          "sound_every_patient": true
+        },
+        {
+          "moduli": 3,
+          "x_bits": 16,
+          "w_bits": 26,
+          "plaintext_bits": 124,
+          "certified_fraction": 0.999,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0,
+          "sound_every_patient": true
+        }
+      ],
+      "ladder_chosen_on_validation": [
+        2,
+        3
+      ],
+      "apr": {
+        "patients": 1000,
+        "diagnosed": 999,
+        "referred": 1,
+        "wrong_diagnoses": 0,
+        "patients_per_level": [
+          999,
+          0
+        ],
+        "mean_cost": 2.003,
+        "cost_if_always_top": 3.0
+      },
+      "fixed_top_moduli": 3,
+      "fixed_top_referred": 1
+    },
+    "M2-16": {
+      "test_auc": 0.8919626666666667,
+      "levels": [
+        {
+          "moduli": 2,
+          "x_bits": 2,
+          "w_bits": 2,
+          "plaintext_bits": 74,
+          "certified_fraction": 0.0,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 309,
+          "sound_every_patient": true
+        },
+        {
+          "moduli": 3,
+          "x_bits": 11,
+          "w_bits": 11,
+          "plaintext_bits": 149,
+          "certified_fraction": 0.482,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 2,
+          "sound_every_patient": true
+        },
+        {
+          "moduli": 4,
+          "x_bits": 16,
+          "w_bits": 16,
+          "plaintext_bits": 199,
+          "certified_fraction": 0.983,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 1,
+          "sound_every_patient": true
+        },
+        {
+          "moduli": 5,
+          "x_bits": 16,
+          "w_bits": 22,
+          "plaintext_bits": 241,
+          "certified_fraction": 0.996,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0,
+          "sound_every_patient": true
+        },
+        {
+          "moduli": 6,
+          "x_bits": 16,
+          "w_bits": 26,
+          "plaintext_bits": 269,
+          "certified_fraction": 0.996,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0,
+          "sound_every_patient": true
+        }
+      ],
+      "ladder_chosen_on_validation": [
+        4,
+        6
+      ],
+      "apr": {
+        "patients": 1000,
+        "diagnosed": 996,
+        "referred": 4,
+        "wrong_diagnoses": 0,
+        "patients_per_level": [
+          983,
+          13
+        ],
+        "mean_cost": 4.102,
+        "cost_if_always_top": 6.0
+      },
+      "fixed_top_moduli": 6,
+      "fixed_top_referred": 4
+    }
+  }
+}

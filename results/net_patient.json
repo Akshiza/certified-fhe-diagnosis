@@ -1,0 +1,144 @@
+{
+  "modulus_bits_assumption": 30,
+  "bound_extra_bits": 4,
+  "models": {
+    "M1": {
+      "levels": [
+        {
+          "moduli": 2,
+          "x_bits": 10,
+          "w_bits": 10,
+          "plaintext_bits": 60,
+          "global_bound": 9.270979278121247,
+          "patient_bound_median": 1.861094369221008,
+          "sound_every_patient": true,
+          "max_error_over_bound": 0.016891692069298886,
+          "patients": 624,
+          "certified": 522,
+          "certified_fraction": 0.8365384615384616,
+          "flips_total": 0,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0
+        },
+        {
+          "moduli": 3,
+          "x_bits": 12,
+          "w_bits": 18,
+          "plaintext_bits": 87,
+          "global_bound": 0.2125117887639084,
+          "patient_bound_median": 0.043757687038783966,
+          "sound_every_patient": true,
+          "max_error_over_bound": 0.10117436847762183,
+          "patients": 624,
+          "certified": 620,
+          "certified_fraction": 0.9935897435897436,
+          "flips_total": 0,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0
+        },
+        {
+          "moduli": 4,
+          "x_bits": 15,
+          "w_bits": 21,
+          "plaintext_bits": 102,
+          "global_bound": 0.026561096722170396,
+          "patient_bound_median": 0.005466957791007104,
+          "sound_every_patient": true,
+          "max_error_over_bound": 0.10314260603295784,
+          "patients": 624,
+          "certified": 624,
+          "certified_fraction": 1.0,
+          "flips_total": 0,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0
+        }
+      ],
+      "ladder_chosen_on_validation": [
+        2,
+        3,
+        4
+      ],
+      "apr": {
+        "patients": 624,
+        "diagnosed": 624,
+        "referred": 0,
+        "wrong_diagnoses": 0,
+        "patients_per_level": [
+          522,
+          91,
+          11
+        ],
+        "mean_cost": 2.5224358974358974,
+        "cost_if_always_top": 4.0
+      }
+    },
+    "M2": {
+      "levels": [
+        {
+          "moduli": 3,
+          "x_bits": 2,
+          "w_bits": 2,
+          "plaintext_bits": 66,
+          "global_bound": 210539367.6626724,
+          "patient_bound_median": 25695611.854043916,
+          "sound_every_patient": true,
+          "max_error_over_bound": 7.276070082019947e-07,
+          "patients": 624,
+          "certified": 0,
+          "certified_fraction": 0.0,
+          "flips_total": 80,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 80
+        },
+        {
+          "moduli": 5,
+          "x_bits": 9,
+          "w_bits": 13,
+          "plaintext_bits": 146,
+          "global_bound": 1260.0861803508024,
+          "patient_bound_median": 2.0787498877881587,
+          "sound_every_patient": true,
+          "max_error_over_bound": 0.021470622161461186,
+          "patients": 624,
+          "certified": 510,
+          "certified_fraction": 0.8173076923076923,
+          "flips_total": 1,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 1
+        },
+        {
+          "moduli": 6,
+          "x_bits": 12,
+          "w_bits": 16,
+          "plaintext_bits": 176,
+          "global_bound": 156.3902728991175,
+          "patient_bound_median": 0.244339492296964,
+          "sound_every_patient": true,
+          "max_error_over_bound": 0.018261454338761546,
+          "patients": 624,
+          "certified": 612,
+          "certified_fraction": 0.9807692307692307,
+          "flips_total": 0,
+          "flips_among_certified": 0,
+          "flips_among_uncertified": 0
+        }
+      ],
+      "ladder_chosen_on_validation": [
+        5,
+        6
+      ],
+      "apr": {
+        "patients": 624,
+        "diagnosed": 612,
+        "referred": 12,
+        "wrong_diagnoses": 0,
+        "patients_per_level": [
+          510,
+          102
+        ],
+        "mean_cost": 6.096153846153846,
+        "cost_if_always_top": 6.0
+      }
+    }
+  }
+}

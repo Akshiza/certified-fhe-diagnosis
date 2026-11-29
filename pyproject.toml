@@ -1,0 +1,21 @@
+[project]
+name = "certified"
+version = "0.1.0"
+description = "Per-patient certified diagnoses and precision cost in integer homomorphic-encryption inference"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openfhe==1.6.1.0.24.4",
+    "pandas>=3.1.1",
+    "scikit-learn>=1.9.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.10.2,<0.11"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
